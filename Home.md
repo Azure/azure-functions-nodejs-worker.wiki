@@ -2,6 +2,4 @@
 Please see the [README](https://github.com/Azure/azure-functions-nodejs-worker/blob/master/README.md) for an overview of this project.
 
 ### Node Versions
-The nodejs language worker supports Active LTS and Current versions of node. See the node repo for [release timeline](https://github.com/nodejs/Release) for more.
-
-_Suggested Node.js Versions_: 8.11.1 and 10.6.0
+The Node.js language worker supports long-term support (LTS) versions of Node.js. See the [Node.js Release repo](https://github.com/nodejs/Release) for more.
