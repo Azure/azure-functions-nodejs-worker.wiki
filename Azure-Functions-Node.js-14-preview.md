@@ -1,6 +1,4 @@
-> Note: Node.js 14 support for Azure Functions is currently being rolled out. If you do not see the option in your client tooling or Azure portal, check again soon.
-
-While Node.js 14 support for Azure Functions is in preview, please keep in mind the following.
+While Node.js 14 support for Azure Functions is in preview, please keep the following in mind.
 
 * When running locally, use [Azure Functions Core Tools](https://github.com/Azure/azure-functions-core-tools) 3.0.2996 or higher.
 * To create an app in Azure, use the Azure portal or VS Code. Other deployment options will be added shortly.
