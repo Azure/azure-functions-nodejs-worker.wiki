@@ -1,1 +1,0 @@
-NOTE: This content has been moved to the main README: https://github.com/Azure/azure-functions-nodejs-worker
