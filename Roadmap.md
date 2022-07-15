@@ -28,7 +28,7 @@ We estimate public preview for August 2022 and general availability for November
 - [ ] :runner: Add support for Windows in Azure
 - [ ] :runner: Add support for Linux in Azure
 - [ ] :runner: Ensure existing performance optimizations also apply for Node 18 apps in Azure
-- [ ] Add Node 18 as an option in tooling (VS Code, portal, core tools, az cli)
+- [ ] :runner: Add Node 18 as an option in tooling (VS Code, portal, core tools, az cli)
 
 ## New programming model
 
@@ -37,9 +37,9 @@ We estimate public preview for October 2022 and general availability for March 2
 ### Design & Engineering
 
 - [x] Expose a core api from the worker so that apps and npm packages can contribute programming model features (e.g. registering hooks & functions) [#567](https://github.com/Azure/azure-functions-nodejs-worker/issues/567)
-- [ ] Establish a new pattern of shipping the programming model in an npm package instead of directly in Azure. We plan to ship both the old and new programming models in this manner. [#568](https://github.com/Azure/azure-functions-nodejs-worker/issues/568)
+- [ ] :runner: Establish a new pattern of shipping the programming model in an npm package instead of directly in Azure. We plan to ship both the old and new programming models in this manner. [#568](https://github.com/Azure/azure-functions-nodejs-worker/issues/568)
 - [x] Prototype the main options for the new programming model
-- [ ] :runner: Narrow down the programming model options to just one through feedback and user studies
+- [x] Narrow down the programming model options to just one through feedback and user studies
 
 ### Implementation
 - [ ] :runner: Add entrypoint for app-level code [#537](https://github.com/Azure/azure-functions-nodejs-worker/issues/537)
