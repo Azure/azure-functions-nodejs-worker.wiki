@@ -25,10 +25,10 @@ NOTE: Stretch goals are features unlikely to make the "public preview" phase wit
 We estimate public preview for August 2022 and general availability for November 2022. The following list is somewhat simplified as there are additional processes and requirements only tracked internally.
 
 - [x] Add support in the worker
-- [ ] :runner: Add support for Windows in Azure
-- [ ] :runner: Add support for Linux in Azure
+- [x] Add support for Windows in Azure
+- [x] Add support for Linux in Azure
+- [x] Add Node 18 as an option in tooling (VS Code, portal, core tools, az cli)
 - [ ] :runner: Ensure existing performance optimizations also apply for Node 18 apps in Azure
-- [ ] :runner: Add Node 18 as an option in tooling (VS Code, portal, core tools, az cli)
 
 ## New programming model
 
@@ -37,18 +37,20 @@ We estimate public preview for October 2022 and general availability for March 2
 ### Design & Engineering
 
 - [x] Expose a core api from the worker so that apps and npm packages can contribute programming model features (e.g. registering hooks & functions) [#567](https://github.com/Azure/azure-functions-nodejs-worker/issues/567)
-- [ ] :runner: Establish a new pattern of shipping the programming model in an npm package instead of directly in Azure. We plan to ship both the old and new programming models in this manner. [#568](https://github.com/Azure/azure-functions-nodejs-worker/issues/568)
+- [x] Establish a new pattern of shipping the programming model in an npm package instead of directly in Azure. We plan to ship both the old and new programming models in this manner. [#568](https://github.com/Azure/azure-functions-nodejs-worker/issues/568)
 - [x] Prototype the main options for the new programming model
 - [x] Narrow down the programming model options to just one prototype through feedback and user studies
+- [ ] :muscle: Do another user study on the final prototype
 
 ### Implementation
-- [ ] :runner: Add entrypoint for app-level code [#537](https://github.com/Azure/azure-functions-nodejs-worker/issues/537)
-- [ ] Allow registering functions through code instead of "function.json" files [#569](https://github.com/Azure/azure-functions-nodejs-worker/issues/569)
-- [ ] Implement new programming model based on [prototype](https://github.com/ejizba/func-nodejs-prototype) mentioned above [#480](https://github.com/Azure/azure-functions-nodejs-worker/issues/480)
-- [ ] Include long-standing breaking change feature requests from the backlog
-    - [ ] Simplify and remove duplication on the `context` object [#204](https://github.com/Azure/azure-functions-nodejs-worker/issues/204)
-    - [ ] :muscle: Handle all falsy values appropriately [#388](https://github.com/Azure/azure-functions-nodejs-worker/issues/388)
-    - [ ] :muscle: Consistently handle binary data [#294](https://github.com/Azure/azure-functions-nodejs-worker/issues/294)
+- [x] Add entrypoint for app-level code [#537](https://github.com/Azure/azure-functions-nodejs-worker/issues/537)
+- [x] Allow registering functions through code instead of "function.json" files [#569](https://github.com/Azure/azure-functions-nodejs-worker/issues/569)
+- [x] Implement new programming model based on [prototype](https://github.com/ejizba/func-nodejs-prototype) mentioned above [#480](https://github.com/Azure/azure-functions-nodejs-worker/issues/480)
+- [ ] Support majority of important triggers in new programming model
+- [ ] :runner: Include long-standing breaking change feature requests from the backlog
+    - [x] Simplify and remove duplication on the `context` object [#204](https://github.com/Azure/azure-functions-nodejs-worker/issues/204)
+    - [x] Handle all falsy values appropriately [#388](https://github.com/Azure/azure-functions-nodejs-worker/issues/388)
+    - [x] Consistently handle binary data [#294](https://github.com/Azure/azure-functions-nodejs-worker/issues/294)
     - [ ] :muscle: Consistently case headers [#274](https://github.com/Azure/azure-functions-nodejs-worker/issues/274)
 - [ ] :muscle: Design and document unit testing best practices [#120](https://github.com/Azure/azure-functions-nodejs-worker/issues/120)
 
