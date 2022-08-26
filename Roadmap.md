@@ -46,7 +46,7 @@ We estimate public preview for October 2022 and general availability for March 2
 - [x] Add entrypoint for app-level code [#537](https://github.com/Azure/azure-functions-nodejs-worker/issues/537)
 - [x] Allow registering functions through code instead of "function.json" files [#569](https://github.com/Azure/azure-functions-nodejs-worker/issues/569)
 - [x] Implement new programming model based on [prototype](https://github.com/ejizba/func-nodejs-prototype) mentioned above [#480](https://github.com/Azure/azure-functions-nodejs-worker/issues/480)
-- [ ] :runner: Support http, timer, and majority of azure resource triggers
+- [x] Support http, timer, and majority of azure resource triggers
 - [ ] :runner: Support durable triggers
 - [ ] :runner: Include long-standing breaking change feature requests from the backlog
     - [x] Simplify and remove duplication on the `context` object [#204](https://github.com/Azure/azure-functions-nodejs-worker/issues/204)
