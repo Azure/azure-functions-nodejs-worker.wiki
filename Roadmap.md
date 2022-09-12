@@ -50,7 +50,7 @@ We estimate public preview for October 2022 and general availability for March 2
 - [x] Implement new programming model based on [prototype](https://github.com/ejizba/func-nodejs-prototype) mentioned above [#480](https://github.com/Azure/azure-functions-nodejs-worker/issues/480)
 - [x] Support http, timer, and majority of azure resource triggers
 - [ ] :runner: Support durable triggers
-- [ ] :runner: Include long-standing breaking change feature requests from the backlog
+- [x] :runner: Include long-standing breaking change feature requests from the backlog
     - [x] Simplify and remove duplication on the `context` object [#204](https://github.com/Azure/azure-functions-nodejs-worker/issues/204)
     - [x] Handle all falsy values appropriately [#388](https://github.com/Azure/azure-functions-nodejs-worker/issues/388)
     - [x] Consistently handle binary data [#294](https://github.com/Azure/azure-functions-nodejs-worker/issues/294)
@@ -61,9 +61,9 @@ We estimate public preview for October 2022 and general availability for March 2
 
 These apply to core tools, VS Code, the Portal, and in rare cases the az cli.
 
-- [ ] :runner: Create new templates, aiming for parity with the old programming model
-- [ ] Support creating a new project
-- [ ] Add information messages to encourage users to try the new model
+- [x] Create new templates, aiming for parity with the old programming model
+- [ ] :runner: Support creating a new project
+- [ ] :runner: Add information messages to encourage users to try the new model
 - [ ] :muscle: Support creating a new function
 
 ## Distributed Tracing
