@@ -22,7 +22,7 @@ NOTE: Stretch goals are features unlikely to make the "public preview" phase wit
 
 ## Node 18
 
-We estimate public preview for August 2022 and general availability for November 2022. The following list is somewhat simplified as there are additional processes and requirements only tracked internally.
+We estimate public preview for August 2022 and general availability for December 2022. The following list is somewhat simplified as there are additional processes and requirements only tracked internally.
 
 - [x] Add support in the worker
 - [x] Add support for Windows in Azure
@@ -30,11 +30,14 @@ We estimate public preview for August 2022 and general availability for November
 - [x] Add Node 18 as an option in tooling (VS Code, portal, core tools, az cli)
 - [x] [Announce public preview](https://azure.microsoft.com/updates/public-preview-nodejs-18-in-azure-functions/) 🎉
 - [ ] :runner: Ensure existing performance optimizations also apply for Node 18 apps in Azure
+- [ ] Roll out LTS version of Node.js once it is available
 - [ ] Announce GA
 
 ## New programming model
 
-We estimate public preview for October 2022 and general availability for March 2023.
+We estimate public preview for January 2023 and general availability for April 2023.
+
+NOTE: Public preview was delayed from our original goal of October 2022, but you can still try it out (if you're feeling adventurous) during our "private preview" phase: https://aka.ms/AzFuncNodeV4
 
 ### Design & Engineering
 
@@ -42,7 +45,6 @@ We estimate public preview for October 2022 and general availability for March 2
 - [x] Establish a new pattern of shipping the programming model in an npm package instead of directly in Azure. We plan to ship both the old and new programming models in this manner. [#568](https://github.com/Azure/azure-functions-nodejs-worker/issues/568)
 - [x] Prototype the main options for the new programming model
 - [x] Narrow down the programming model options to just one prototype through feedback and user studies
-- [ ] :muscle: Do another user study on the final prototype
 
 ### Implementation
 - [x] Add entrypoint for app-level code [#537](https://github.com/Azure/azure-functions-nodejs-worker/issues/537)
