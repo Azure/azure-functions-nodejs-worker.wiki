@@ -29,8 +29,8 @@ We estimate public preview for August 2022 and general availability for December
 - [x] Add support for Linux in Azure
 - [x] Add Node 18 as an option in tooling (VS Code, portal, core tools, az cli)
 - [x] [Announce public preview](https://azure.microsoft.com/updates/public-preview-nodejs-18-in-azure-functions/) 🎉
-- [ ] :runner: Ensure existing performance optimizations also apply for Node 18 apps in Azure
-- [ ] Roll out LTS version of Node.js once it is available
+- [x] Ensure existing performance optimizations also apply for Node 18 apps in Azure
+- [ ] :runner: Roll out LTS version of Node.js
 - [ ] Announce GA
 
 ## New programming model
