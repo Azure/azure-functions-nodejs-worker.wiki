@@ -35,7 +35,7 @@ We estimate public preview for August 2022 and general availability for December
 
 ## New programming model
 
-We estimate public preview for January 2023 and general availability for April 2023.
+We estimate public preview for February 2023 and general availability for May 2023.
 
 NOTE: Public preview was delayed from our original goal of October 2022, but you can still try it out (if you're feeling adventurous) during our "private preview" phase: https://aka.ms/AzFuncNodeV4
 
@@ -66,7 +66,7 @@ These apply to core tools, VS Code, the Portal, and in rare cases the az cli.
 - [x] Create new templates, aiming for parity with the old programming model
 - [ ] :runner: Support creating a new project
 - [ ] :runner: Add information messages to encourage users to try the new model
-- [ ] :muscle: Support creating a new function
+- [ ] :runner: Support creating a new function
 
 ## Distributed Tracing
 
