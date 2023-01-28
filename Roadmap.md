@@ -30,8 +30,8 @@ We estimate public preview for August 2022 and general availability for January 
 - [x] Add Node 18 as an option in tooling (VS Code, portal, core tools, az cli)
 - [x] [Announce public preview](https://azure.microsoft.com/updates/public-preview-nodejs-18-in-azure-functions/) 🎉
 - [x] Ensure existing performance optimizations also apply for Node 18 apps in Azure
-- [ ] :runner: Roll out LTS version of Node.js
-- [ ] Announce GA
+- [x] Roll out LTS version of Node.js
+- [ ] Announce GA (🤫 coming very soon!!!)
 
 ## New programming model
 
@@ -51,8 +51,8 @@ NOTE: Public preview was delayed from our original goal of October 2022, but you
 - [x] Allow registering functions through code instead of "function.json" files [#569](https://github.com/Azure/azure-functions-nodejs-worker/issues/569)
 - [x] Implement new programming model based on [prototype](https://github.com/ejizba/func-nodejs-prototype) mentioned above [#480](https://github.com/Azure/azure-functions-nodejs-worker/issues/480)
 - [x] Support http, timer, and majority of azure resource triggers
-- [ ] :runner: Support durable triggers
-- [x] :runner: Include long-standing breaking change feature requests from the backlog
+- [x] Support durable triggers
+- [x] Include long-standing breaking change feature requests from the backlog
     - [x] Simplify and remove duplication on the `context` object [#204](https://github.com/Azure/azure-functions-nodejs-worker/issues/204)
     - [x] Handle all falsy values appropriately [#388](https://github.com/Azure/azure-functions-nodejs-worker/issues/388)
     - [x] Consistently handle binary data [#294](https://github.com/Azure/azure-functions-nodejs-worker/issues/294)
@@ -64,8 +64,8 @@ NOTE: Public preview was delayed from our original goal of October 2022, but you
 These apply to core tools, VS Code, the Portal, and in rare cases the az cli.
 
 - [x] Create new templates, aiming for parity with the old programming model
-- [ ] :runner: Support creating a new project
-- [ ] :runner: Add information messages to encourage users to try the new model
+- [x] Support creating a new project
+- [x] Add information messages to encourage users to try the new model
 - [ ] :runner: Support creating a new function
 
 ## Distributed Tracing
