@@ -31,7 +31,7 @@ We estimate public preview for August 2022 and general availability for January 
 - [x] [Announce public preview](https://azure.microsoft.com/updates/public-preview-nodejs-18-in-azure-functions/) 🎉
 - [x] Ensure existing performance optimizations also apply for Node 18 apps in Azure
 - [x] Roll out LTS version of Node.js
-- [ ] Announce GA (🤫 coming very soon!!!)
+- [x] [Announce GA](https://azure.microsoft.com/updates/generally-available-azure-functions-support-for-nodejs-18/) 🎉
 
 ## New programming model
 
