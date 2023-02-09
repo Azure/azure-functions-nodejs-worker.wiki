@@ -35,7 +35,7 @@ The following list is somewhat simplified as there are additional processes and 
 
 ## New programming model
 
-We estimate public preview for February 2023 and general availability for May 2023.
+We estimate public preview for March 2023 and general availability for July 2023.
 
 NOTE: Public preview was delayed from our original goal of October 2022, but you can still try it out (if you're feeling adventurous) during our "private preview" phase: https://aka.ms/AzFuncNodeV4
 
