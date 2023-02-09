@@ -22,7 +22,7 @@ NOTE: Stretch goals are features unlikely to make the "public preview" phase wit
 
 ## Node 18
 
-We estimate public preview for August 2022 and general availability for January 2023. The following list is somewhat simplified as there are additional processes and requirements only tracked internally.
+The following list is somewhat simplified as there are additional processes and requirements only tracked internally.
 
 - [x] Add support in the worker
 - [x] Add support for Windows in Azure
