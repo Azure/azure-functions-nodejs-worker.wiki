@@ -80,7 +80,7 @@ This theme is a collaboraton with the app insights team and is subject to their 
 
 - [x] Adopt a linear-time orchestrator replay algorithm for dramatic performance improvements [durable#305](https://github.com/Azure/azure-functions-durable-js/pull/305)
 - [x] Allow orchestrators to have timers longer than 6 days [durable#325](https://github.com/Azure/azure-functions-durable-js/issues/325)
-- [ ] :runner: Support fire-and-forget `SignalEntity` API [durable#327](https://github.com/Azure/azure-functions-durable-js/issues/327)
+- [x] Support fire-and-forget `SignalEntity` API [durable#327](https://github.com/Azure/azure-functions-durable-js/issues/327)
 - [ ] Support mutual exclusion for Entities [durable#326](https://github.com/Azure/azure-functions-durable-js/issues/326)
 - [ ] Support starting new orchestrations within Entities [durable#330](https://github.com/Azure/azure-functions-durable-js/issues/330)
 - [ ] Support starting a new orchestration from within orchestrators [durable#328](https://github.com/Azure/azure-functions-durable-js/issues/328)
