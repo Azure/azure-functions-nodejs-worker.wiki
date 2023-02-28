@@ -66,7 +66,7 @@ These apply to core tools, VS Code, the Portal, and in rare cases the az cli.
 - [x] Create new templates, aiming for parity with the old programming model
 - [x] Support creating a new project
 - [x] Add information messages to encourage users to try the new model
-- [ ] :runner: Support creating a new function
+- [x] Support creating a new function
 
 ## Distributed Tracing
 
