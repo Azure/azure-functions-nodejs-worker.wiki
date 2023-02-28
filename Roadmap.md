@@ -73,7 +73,7 @@ These apply to core tools, VS Code, the Portal, and in rare cases the az cli.
 This theme is a collaboraton with the app insights team and is subject to their priorities and timelines. With that caveat in mind, we estimate this will work will wrap up in late 2022 or early 2023.
 
 - [x] Expose invocation hooks [#522](https://github.com/Azure/azure-functions-nodejs-worker/issues/522)
-- [ ] :runner: Leverage invocation hooks in the appinsights package to reduce the amount of boilerplate code required in a user's app
+- [x] Leverage invocation hooks in the appinsights package to reduce the amount of boilerplate code required in a user's app [v2.4.2](https://github.com/microsoft/ApplicationInsights-node.js/releases/tag/2.4.2)
 - [ ] :muscle: Leverage the updated appinsights package/agent to allow users to benefit from app insights with _zero_ boilerplate code required [#523](https://github.com/Azure/azure-functions-nodejs-worker/issues/523)
 
 ## Durable Functions
