@@ -1,8 +1,7 @@
 1. Update the worker version if necessary, based on [semver rules](https://semver.org/). Run the following command: `npm run updateVersion -- --version <insert version>`. Create a PR with those changes and merge before proceeding.
 2. Run the [release pipeline](https://azfunc.visualstudio.com/Azure%20Functions/_build?definitionId=10&_a=summary) with "IsPrerelease" unchecked and the "UploadPackageToPreReleaseFeed" variable set to "True"
-3. 
-4. Submit a PR to the host repo updating the NodeJsWorker package reference. Example PR [here](https://github.com/Azure/azure-functions-host/pull/9630)
-5. Publish a [GitHub release](https://github.com/Azure/azure-functions-nodejs-worker/releases) with the following note:
+3. Submit a PR to the host repo updating the NodeJsWorker package reference. Example PR [here](https://github.com/Azure/azure-functions-host/pull/9630)
+4. Publish a [GitHub release](https://github.com/Azure/azure-functions-nodejs-worker/releases) with the following note:
 
     > NOTE: This version of the worker was included with &lt;insert version&gt; of the host which has not finished rolling out in Azure yet.
 
