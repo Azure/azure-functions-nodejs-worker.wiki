@@ -1,5 +1,6 @@
 1. Update the worker version if necessary, based on [semver rules](https://semver.org/). Run the following command: `npm run updateVersion -- --version <insert version>`. Create a PR with those changes and merge before proceeding.
-2. Run the [release pipeline](https://dev.azure.com/azfunc/internal/_build?definitionId=526) with "IsPrerelease" unchecked and the "UploadPackageToPreReleaseFeed" variable set to "True"
+2. Run the [build pipeline](https://dev.azure.com/azfunc/internal/_build?definitionId=526) with "IsPrerelease" unchecked to create a non-alpha nuget package artifact.
+3. Run the [release pipeline](https://dev.azure.com/azfunc/Azure%20Functions/_release?_a=releases&view=all&definitionId=117), selecting the artifact from the build you just ran. This will upload the worker nuget package to a feed consumed by the host repo.
 3. Submit a PR to the host repo updating the NodeJsWorker package reference. Example PR [here](https://github.com/Azure/azure-functions-host/pull/9630)
 4. Publish a [GitHub release](https://github.com/Azure/azure-functions-nodejs-worker/releases) with the following note:
 
